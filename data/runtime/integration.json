@@ -1,0 +1,18 @@
+{
+  "method": "DOP853",
+  "levels": [
+    {
+      "atol_normalized": 1e-11,
+      "max_step_s": 0.0005,
+      "rtol": 1e-09
+    },
+    {
+      "atol_normalized": 1e-12,
+      "max_step_s": 0.00025,
+      "rtol": 1e-10
+    }
+  ],
+  "tolerances": {
+    "completion": 1e-09
+  }
+}

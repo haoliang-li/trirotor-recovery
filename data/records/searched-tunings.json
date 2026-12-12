@@ -1,0 +1,133 @@
+{
+  "entry_targets_s": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "log_search_ranges": {
+    "LQR": {
+      "q_a": [
+        0.001,
+        1000
+      ],
+      "q_att": [
+        0.01,
+        100
+      ],
+      "q_b": [
+        0.01,
+        100
+      ],
+      "q_beta": [
+        0.01,
+        100
+      ],
+      "q_f": [
+        0.01,
+        100
+      ],
+      "q_omega": [
+        0.01,
+        100
+      ],
+      "q_r": [
+        0.01,
+        100
+      ],
+      "r_beta": [
+        0.001,
+        1000
+      ],
+      "r_u": [
+        0.01,
+        10000
+      ]
+    },
+    "MES": {
+      "D_zeta": [
+        1.2,
+        19.2
+      ],
+      "K_zeta": [
+        2.25,
+        36
+      ],
+      "lambda_p": [
+        0.375,
+        6
+      ],
+      "position_gain": [
+        0.0625,
+        1
+      ],
+      "velocity_gain": [
+        0.225,
+        3.6
+      ]
+    }
+  },
+  "selected": {
+    "LQR, low peak": {
+      "q_a": 1000.0,
+      "q_att": 3.8928364733844583,
+      "q_b": 0.04149660955938485,
+      "q_beta": 0.24236619572493084,
+      "q_f": 0.9263165764603694,
+      "q_omega": 8.261782408555298,
+      "q_r": 0.024396343899532012,
+      "r_beta": 0.001,
+      "r_u": 76.20326402571872
+    },
+    "LQR, searched": {
+      "q_a": 42.959823039251916,
+      "q_att": 3.8928364733844583,
+      "q_b": 0.04149660955938485,
+      "q_beta": 0.024236619572493085,
+      "q_f": 0.9263165764603694,
+      "q_omega": 8.261782408555298,
+      "q_r": 0.024396343899532012,
+      "r_beta": 0.001,
+      "r_u": 76.20326402571872
+    },
+    "MES, searched": {
+      "D_zeta": 2.22418416305639,
+      "K_zeta": 11.226570912410944,
+      "lambda_p": 4.186553578208751,
+      "position_gain": 0.08623515255553117,
+      "velocity_gain": 0.2837381182603563
+    }
+  },
+  "normalization": {
+    "state": {
+      "position_m": 0.02,
+      "velocity_m_s": 0.05,
+      "attitude_deg": 1,
+      "body_rate_deg_s": 2,
+      "thrust_fraction_of_healthy": 0.02,
+      "tilt_deg": 0.25,
+      "tilt_rate_deg_s": 2
+    },
+    "command": {
+      "thrust_fraction_of_healthy": 0.15,
+      "tilt_deg": 0.25
+    }
+  },
+  "lqi_base_weights": {
+    "q_r": 2.137,
+    "q_att": 1.696,
+    "q_I": 0.5274,
+    "r_u": 2.158
+  },
+  "mes_i_epsilon": 0.05,
+  "search_budget": {
+    "sobol_points": 512,
+    "pattern_search_proposals": 1024,
+    "lqr_goal_s": 3,
+    "mes_goal_s": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lambda_p": "2",
+  "trims": [
+    "j1_o-0.5",
+    "j1_o+0.0",
+    "j1_o+0.5",
+    "j2_o-0.5",
+    "j2_o+0.0",
+    "j2_o+0.5"
+  ],
+  "sha256": {
+    "native/check_interval.py": "5b0ec1c24485727ae86771cddd50c979901bd7bc2defe1bef0c5b182f636f409",
+    "native/interval_core.py": "2e5e9db68e6a33915067ab9c868caea2fe31b545d478fc406f1cbfaed8cccfc0",
+    "native/taylor.py": "28ad150fd37f54fddc02648b9e15b89a2184b17c10f2fb5bc462e487b8d47761",
+    "native/outward.py": "2fbd1a9883cf74384726882ffce5c4f5a9c82a3543fec3733fb0d141ce147f18",
+    "native/inputs/expressions.py": "1af0de0f3b4bd61d02a287c837ebb4100083bd4ba9decbe12b468f78ff2d520b",
+    "lambda2/model.py": "ff23ecb2491e713806fb6cf62f422fb65ec0263a20b59679403ea6424cb2e300",
+    "lambda2/native.py": "93d32ca8028b91635c3e2b3d3c50f336a183ec59ad11228eb8f1c94adad3ed1e",
+    "lambda2/certificates.npz": "f5249a0419c1dd09f2f6211326a0f2b5a81f0c7afb34a63de518497c13d99a15",
+    "lambda2/cases.csv": "2732eac1fbc543e4e7f15ac8b037e18de51e0f719eca693d781b0c3a15cbdd9f"
+  }
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Cite the manuscript and this repository when referring to the verification files.
+title: "Energy shaping across an actuation singularity: certified recovery of a jammed tilt-trirotor"
+type: software
+authors:
+  - family-names: Li
+    given-names: Haoliang
+  - family-names: Chen
+    given-names: Jian
+repository-code: https://github.com/haoliang-li/trirotor-recovery
+version: automatica-submission
